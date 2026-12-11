@@ -1,0 +1,41 @@
+:root {
+  --navy:#15406a;
+  --navy-dark:#103453;
+}
+
+body { background: #fff; color: #212529; }
+
+.navbar-navy { background-color: var(--navy); }
+.navbar-navy .navbar-brand,
+.navbar-navy .nav-link,
+.navbar-navy .nav-user { color: rgba(255, 255, 255, 0.85); font-size: 0.08rem; }
+.navbar-navy .navbar-brand { font-size: 0.9rem; color: #fff; }
+.navbar-navy .nav-link:hover { color: #fff; }
+
+.page-header { background-color: #f8f8f8; padding: 3rem 0; margin-bottom: 1.5rem; }
+.page-header h1 { font-weight: 300; font-size: 3rem; }
+
+.btn-navy { background-color: var(--navy); border-color: var(--navy); color: #fff; }
+.btn-navy:hover, .btn-navy:focus { background-color: var(--navy-dark); }
+.btn-navy:disabled { background-color: #5b9bf0; border-color: #5b9bf0; color: #fff; }
+
+.badge-navy { background-color: var(--navy); color: #fff; }
+.section-title { color: #6c757d; font-weight: 600; font-size: 1.05rem; }
+
+.info-card { max-width: 330px; font-size: 0.8rem; }
+.info-card .card-header { background-color: #f4f4f9; font-size: 0.9rem; }
+.info-card table { margin-bottom: 0; }
+.info-card th { width: 40%; }
+.info-card td { color: #6c757d; }
+.info-card tr:nth-child(odd) >  * { background-color: #efefef; }
+
+.car-item { background-color: #f4f4f9; padding: 0.9rem; margin-bottom: 1rem; }
+.car-item .car-name { color: var(--navy); font-size: 0.9rem; }
+.car-item small { color: #6c757d; }
+.car-item.done .car-name,
+.car-item.done small,
+.car-item.done .month strong {opacity: 0.45;}
+
+.submitted-box { background-color: #8bbfa8; color: #fff; font-size: 0.75rem; padding: 0.6rem; text-align: center; }
+.footer-text { font-size: 0.75rem; color: #6c757d; padding: 2rem 0; }
+.login-card { max-width: 360px; margin: 3rem auto 1.5rem; font-size: 0.85rem; }
